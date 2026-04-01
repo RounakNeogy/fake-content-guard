@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake Content Guard</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Fake Content Guard</h1>
+      <p class="subtitle">Multi-model deepfake/synthetic media risk analysis</p>
+
+      <div class="row">
+        <label for="apiUrl">API Base URL</label>
+        <input id="apiUrl" value="http://localhost:8080" />
+      </div>
+
+      <button id="scanBtn">Scan Current Page</button>
+      <button id="pickBtn" class="secondary">Pick Specific Image/Video</button>
+      <p id="status" class="status">Ready.</p>
+
+      <section>
+        <h2>Top Findings</h2>
+        <ul id="results"></ul>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
